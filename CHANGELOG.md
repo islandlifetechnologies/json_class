@@ -1,3 +1,7 @@
+## 4.0.1
+
+- Fixed parseDateTime to handle DST properly for locally encoded date times
+
 ## 4.0.0
 
 - Transferred ownership and updated

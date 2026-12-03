@@ -35,6 +35,15 @@ void main() {
       DateTime(2019, 01, 01),
     );
 
+    expect(
+      JsonClass.parseDateTime('2020-06-01T08:30:00-05:00'),
+      DateTime.utc(2020, 06, 01, 13, 30, 00),
+    );
+    expect(
+      JsonClass.parseDateTime('2020-06-01T08:30:00-05:00').toUtc(),
+      DateTime.utc(2020, 06, 01, 13, 30, 00),
+    );
+
     expect(JsonClass.parseDateTime('01/02/2020'), DateTime(2020, 01, 02));
     expect(JsonClass.parseDateTime('01/02/2020').isUtc, false);
 
